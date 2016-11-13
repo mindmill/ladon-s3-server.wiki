@@ -39,3 +39,9 @@ e.g. `http://localhost:8080/admin/cassandra/init`
 ## Ladon home
 All data Ladon writes to the disk can be found in the *ladon.home* directory ( default: ${user.home}/ladon_data )
 If you want to backup your data you can just backup this folder.
+
+## Admin user
+After the schema initialization you can login with the admin user. Username: admin password: admin123 (*please change it!*)
+
+## Logging
+The logs are stored relative to the executable in the file `./logs/ladon.log`
