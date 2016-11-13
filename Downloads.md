@@ -1,4 +1,4 @@
-## Ladon Special Edition (Embedded Cassandra Backend, no ACL, 2 instances only )
+## Ladon SE (Embedded Cassandra Backend, no ACL, 2 instances only )
 
 
 ***
