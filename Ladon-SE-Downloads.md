@@ -5,6 +5,7 @@
 
 * health and metrics endpoint are now excluded from security
 * fixed hostname issue when running without ladon.nodes parameter
+* get version now returns the right version of the file
 
 ***
 [Ladon_SE_1.0.4.jar](https://ladon.org/downloads/ladon_se_1.0.4.jar)
