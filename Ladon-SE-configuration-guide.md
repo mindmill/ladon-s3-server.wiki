@@ -45,3 +45,6 @@ After the schema initialization you can login with the admin user. Username: adm
 
 ## Logging
 The logs are stored relative to the executable in the file `./logs/ladon.log`
+
+## Spring Actuator
+You can find the health and metrics endpoint at `/admin/health` and `/admin/metrics`
