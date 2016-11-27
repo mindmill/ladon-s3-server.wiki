@@ -1,5 +1,10 @@
 ## Ladon SE (Embedded Cassandra Backend, no ACL, 2 instances only )
 
+***
+[Ladon_SE_1.0.5.jar](https://ladon.org/downloads/ladon_se_1.0.5.jar)
+
+* health and metrics endpoint are now excluded from security
+* fixed hostname issue when running without ladon.nodes parameter
 
 ***
 [Ladon_SE_1.0.4.jar](https://ladon.org/downloads/ladon_se_1.0.4.jar)
