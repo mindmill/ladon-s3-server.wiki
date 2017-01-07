@@ -1,4 +1,8 @@
 ## Ladon SE (Embedded Cassandra Backend, no ACL, 2 instances only )
+***
+[Ladon_SE_1.0.6.jar](https://ladon.org/downloads/ladon_se_1.0.6.jar)
+
+* session timeout issue fixed
 
 ***
 [Ladon_SE_1.0.5.jar](https://ladon.org/downloads/ladon_se_1.0.5.jar)
