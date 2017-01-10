@@ -1,4 +1,9 @@
 ## Ladon SE (Embedded Cassandra Backend, no ACL, 2 instances only )
+
+***
+[Ladon_SE_1.0.7.jar](https://ladon.org/downloads/ladon_se_1.0.7.jar)
+
+* Connection close header
 ***
 [Ladon_SE_1.0.6.jar](https://ladon.org/downloads/ladon_se_1.0.6.jar)
 
