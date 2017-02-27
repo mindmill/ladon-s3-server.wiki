@@ -5,6 +5,8 @@
 
 * Support for copyObject (for example usage see [test](https://github.com/mindmill/ladon-s3-server/blob/master/ladon-s3-server-boot/src/test/java/de/mc/ladon/s3server/S3ServerApplicationTests.java#L134) )
 
+* Sources for reference : [Ladon_SE_1.1.0_src.zip](https://ladon.org/downloads/ladon_se_1.1.0_src.zip)
+
 ***
 
 [Ladon_SE_1.0.7.jar](https://ladon.org/downloads/ladon_se_1.0.7.jar)
