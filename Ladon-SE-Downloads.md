@@ -1,4 +1,9 @@
 ## Ladon SE (Embedded Cassandra Backend, no ACL, 2 instances only )
+***
+
+[Ladon_SE_1.1.0.jar](https://ladon.org/downloads/ladon_se_1.1.0.jar)
+
+* Support for copyObject (for example usage see [test](https://github.com/mindmill/ladon-s3-server/blob/master/ladon-s3-server-boot/src/test/java/de/mc/ladon/s3server/S3ServerApplicationTests.java#L134) )
 
 ***
 
