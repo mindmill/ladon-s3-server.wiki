@@ -1,4 +1,4 @@
-Copyright (C) 2016 Mind Consulting
+Copyright (C) 2017 Mind Consulting
 
 Free for private use, commercial support and licensing available
 
