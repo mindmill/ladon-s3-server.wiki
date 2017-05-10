@@ -1,5 +1,12 @@
 ## Ladon SE (Embedded Cassandra Backend, no ACL, 2 instances only )
 ***
+[Ladon_SE_1.2.0.jar](https://ladon.org/downloads/ladon_se_1.2.0.jar)
+* Removed schema migration button
+* Added action to change version flag of existing buckets
+* Allow unversioned buckets with support for hard delete
+* Minor UI improvements
+
+***
 [Ladon_SE_1.1.1.jar](https://ladon.org/downloads/ladon_se_1.1.1.jar)
 * Fix for delete operation regarding versions
 
