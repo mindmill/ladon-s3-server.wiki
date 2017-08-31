@@ -1,5 +1,9 @@
 ## Ladon SE (Embedded Cassandra Backend, no ACL, 2 instances only )
 
+[Ladon_SE_1.4.0.jar](https://ladon.org/downloads/ladon_se_1.4.0.jar)
+* RSS Feed
+
+***
 [Ladon_SE_1.3.0.jar](https://ladon.org/downloads/ladon_se_1.3.0.jar)
 * Remove Version Feature
 * UI URL encoding improvement
