@@ -3,6 +3,7 @@
 [Ladon_SE_1.3.0.jar](https://ladon.org/downloads/ladon_se_1.3.0.jar)
 * Remove Version Feature
 * UI URL encoding improvement
+* Cassandra buffer_pool_use_heap_if_exhausted: true flag enabled
 
 ***
 [Ladon_SE_1.2.1.jar](https://ladon.org/downloads/ladon_se_1.2.1.jar)
